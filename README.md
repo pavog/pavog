@@ -6,7 +6,7 @@ Hi, I'm Paul, a full stack developer at [Aternos](https://aternos.org). I mostly
 
 ### What I'm working on
 
-- **At Aternos:** mostly backend work, the features and technology users never get to see. I also maintain some of Aternos' open source repositories, such as [codex](https://github.com/aternosorg/codex) and [codex-minecraft](https://github.com/aternosorg/codex-minecraft).
+- **At Aternos:** mostly backend work, the features and technology users never get to see. I also maintain some of Aternos' open source repositories, such as [codex](https://github.com/aternosorg/codex), [codex-minecraft](https://github.com/aternosorg/codex-minecraft) for [mclo.gs](https://github.com/aternosorg/mclogs) which you can find at: [/aternosorg](https://github.com/aternosorg/)
 - **Open source:** helping out on projects I personally use.
 - **Smart home:** exploring home automation with openHAB and Home Assistant in my spare time.
 - **Volunteering:** I help out in my local church and community and support a few local non-profit associations.
